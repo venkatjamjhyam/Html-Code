@@ -1,0 +1,59 @@
+<!--Forms:
+    Through using a particular from tag,we are going to send data to the backend using action attribute and method attribute.
+    action attribute :--is used to specify the URL of the server-side script that will handle the form submission.
+    method attribute :--is used to specify the HTTP method that will be used to submit the form data to the server. The most common methods are GET and POST.
+    Inside the form we are going to add different types of elements :
+                1. input :-- is used to create various types of input fields, such as text, password,radio,checkbox,email,date,submit,reset,button number,placeholder etc. The type attribute is used to specify the type of input field.
+                2. textarea :-- is used to create a multi-line text input field.
+                3. placeholder:which provides basic information that input field carries
+                4.Name:which providea  unique identity taht we are going to use in the backend(Python Flask)
+                5.Require:Which makes it as mandatory field to fill the data in that particular input field.
+                6.Select:which is used to create a drop-down list of options.-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!-- 3. placeholder:which provides basic information that input field carries-->
+    <form action="https://www.google.com" target="_blank">
+        <input type="text" placeholder="Enter name" name="name" required><br>
+        <input type="email" placeholder="Enter email" name="email" required><br>
+        <input type="password" placeholder="Enter password" name="password" required><br>    
+        <div>
+        <!--radio buttons are used to select one option from a set of options.-->
+        <input type="radio" id="gmale" name="gender">
+        <label for="gmale">Male</label>
+        <input type="radio" id="gfemale" name="gender">
+        <label for="gfemale">Female</label>
+        </div>
+        <!--checkboxes are used to select one or more options from a set of options.
+        label tag is used to define a label for an input element. The for attribute of the label tag should be the same as the id attribute of the input element to associate the label with the input field.-->
+        <div>
+            <input type="checkbox" id="10th" value="10th">
+            <label for="10th">10th</label>
+            <input type="checkbox" id="Inter" value="Inter">
+            <label for="Inter">Intermediate</label>
+            <input type="checkbox" id="B-Tech" value="B-Tech">
+            <label for="B-Tech">B-Tech</label>
+        </div>
+        <!--select tag is used to create a drop-down list of options. The option tag is used to define an option in the drop-down list. The value attribute of the option tag specifies the value that will be sent to the server when the form is submitted.-->
+        <select>
+            <option value="">Select Your City</option>
+            <option value="">Hyd</option>
+            <option value="">Vijayawada</option>
+            <option value="">Benguluru</option>
+        </select>
+        <div>
+        <label for="">Date of Birth</label>
+        <input type="date">
+        </div>
+        <input type="file"><br>
+        <button>submit</button>
+        
+    </form>
+</body>
+</html>
